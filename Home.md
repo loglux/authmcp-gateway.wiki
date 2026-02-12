@@ -1,37 +1,69 @@
 # AuthMCP Gateway Wiki
 
-Welcome to the AuthMCP Gateway wiki!
+Welcome to the AuthMCP Gateway community wiki!
 
-## 📚 Documentation
+## 📖 Getting Started
 
-**Main Documentation:** See [docs/](https://github.com/loglux/authmcp-gateway/tree/main/docs) folder in repository
+New to AuthMCP Gateway? Start here:
 
-- **[Quick Start](https://github.com/loglux/authmcp-gateway#quick-start)** - Get started in 5 minutes
-- **[Deployment Guide](https://github.com/loglux/authmcp-gateway/blob/main/docs/DEPLOYMENT.md)** - Production setup
-- **[Logging Architecture](https://github.com/loglux/authmcp-gateway/blob/main/docs/LOGGING.md)** - File-based logging
-- **[API Reference](https://github.com/loglux/authmcp-gateway/blob/main/docs/API.md)** - Complete API docs
-- **[Security Testing](https://github.com/loglux/authmcp-gateway/blob/main/docs/SECURITY_TESTING.md)** - Security verification
+- **[Quick Start Guide](https://github.com/loglux/authmcp-gateway#-quick-start)** - Install and run in 5 minutes
+- **[FAQ](FAQ)** - Frequently asked questions
+- **Installation:** `pip install authmcp-gateway` or use Docker
 
-## Wiki Pages
+## 📚 Technical Documentation
 
-### Getting Help
-- **[[FAQ]]** - Frequently Asked Questions
-- **[[Troubleshooting]]** - Common issues and solutions
+For detailed technical docs, see the main repository:
 
-### Integration
-- **[[Integration Examples]]** - Claude.ai, VS Code, custom clients
-- **[[Backend Server Setup]]** - Setting up MCP backend servers
+- **[Deployment Guide](https://github.com/loglux/authmcp-gateway/blob/main/docs/DEPLOYMENT.md)** - Production setup with HTTPS, cloud platforms
+- **[API Reference](https://github.com/loglux/authmcp-gateway/blob/main/docs/API.md)** - Complete REST API documentation
+- **[Logging Architecture](https://github.com/loglux/authmcp-gateway/blob/main/docs/LOGGING.md)** - File-based logging system
+- **[Security Testing](https://github.com/loglux/authmcp-gateway/blob/main/docs/SECURITY_TESTING.md)** - Security verification guide
 
-### Advanced Topics
-- **[[Performance Tuning]]** - Optimizing for high traffic
-- **[[Custom Authentication]]** - Integrating custom auth providers
-- **[[Monitoring & Alerts]]** - Setting up monitoring stack
+## 💬 Community & Support
 
-## 💬 Community
-
-- **[GitHub Issues](https://github.com/loglux/authmcp-gateway/issues)** - Bug reports and feature requests
+- **[FAQ](FAQ)** - Common questions and answers
+- **[GitHub Issues](https://github.com/loglux/authmcp-gateway/issues)** - Bug reports and feature requests  
 - **[GitHub Discussions](https://github.com/loglux/authmcp-gateway/discussions)** - Questions and discussions
+
+## 🎯 Quick Links
+
+### Common Tasks
+
+- **Setup first admin:** Visit `http://localhost:9105/setup` after installation
+- **Add MCP server:** Admin Panel → MCP Servers → Add Server
+- **View logs:** Admin Panel → Auth Logs / MCP Activity
+- **Configure HTTPS:** See [Deployment Guide](https://github.com/loglux/authmcp-gateway/blob/main/docs/DEPLOYMENT.md#https-setup)
+
+### Integration Examples
+
+**Claude.ai Desktop:**
+```json
+{
+  "mcpServers": {
+    "authmcp": {
+      "url": "https://your-domain.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "authorization_url": "https://your-domain.com/authorize",
+        "token_url": "https://your-domain.com/oauth/token"
+      }
+    }
+  }
+}
+```
+
+**Python Client:**
+See [API Reference - Python Examples](https://github.com/loglux/authmcp-gateway/blob/main/docs/API.md#python-example-oauth2-client)
 
 ## 🤝 Contributing
 
-Contributions to documentation are welcome! See [CONTRIBUTING.md](https://github.com/loglux/authmcp-gateway/blob/main/CONTRIBUTING.md) (if exists)
+Contributions welcome! Feel free to:
+- Improve this wiki
+- Report bugs via [Issues](https://github.com/loglux/authmcp-gateway/issues)
+- Ask questions in [Discussions](https://github.com/loglux/authmcp-gateway/discussions)
+- Submit pull requests
+
+---
+
+**Project:** https://github.com/loglux/authmcp-gateway  
+**PyPI:** https://pypi.org/project/authmcp-gateway/
