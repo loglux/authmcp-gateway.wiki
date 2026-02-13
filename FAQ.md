@@ -84,14 +84,15 @@ Options:
 
 **Default settings:**
 - Admin panel sessions: **8 hours**
-- MCP client tokens: **7 days**
-- Refresh tokens: **30 days**
+- MCP client tokens: **24 hours**
+- Refresh tokens: **7 days**
 
-Change in `.env`:
+Change via **Admin → Settings** (recommended) or the settings JSON file.  
+Environment variables are also supported:
 ```bash
-ADMIN_TOKEN_EXPIRE_MINUTES=480     # 8 hours
-JWT_ACCESS_TOKEN_EXPIRE_MINUTES=10080  # 7 days
-JWT_REFRESH_TOKEN_EXPIRE_DAYS=30
+ADMIN_TOKEN_EXPIRE_MINUTES=480        # 8 hours
+JWT_ACCESS_TOKEN_EXPIRE_MINUTES=1440  # 24 hours
+JWT_REFRESH_TOKEN_EXPIRE_DAYS=7
 ```
 
 ### Can I use my own OAuth2 provider (Google, GitHub)?
