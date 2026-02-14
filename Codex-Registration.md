@@ -36,6 +36,37 @@ codex mcp list
 ```
 The MCP server should show `Auth: OAuth`.
 
+## Headless token storage (important)
+
+If Codex runs on a headless server, it may fail to read MCP OAuth tokens from the OS keyring. Force file-based
+storage and re-login:
+
+```toml
+# ~/.codex/config.toml
+mcp_oauth_credentials_store = "file"
+```
+
+Reference: https://developers.openai.com/codex/config-reference
+
+Without this parameter Codex fails to refresh tokens because it looks for a keyring security service and
+fails. That forces you to re-login each time again and again following the manual procedure above.
+After updating the config, restart Codex.
+
+If you are already locked out and see this warning:
+
+```
+⚠ The rag MCP server is not logged in. Run `codex mcp login rag`.
+⚠ MCP startup incomplete (failed: rag)
+```
+
+You can refresh tokens with the helper script without going through the manual authentication procedure again:
+
+```bash
+python3 scripts/codex_refresh_mcp.py rag https://your-domain.com/oauth/token
+```
+
+There is also a small wrapper script: `scripts/codex-refresh`.
+
 ## Calling Tools From Codex
 
 In Codex chat:
