@@ -50,7 +50,7 @@ docker-compose down && docker-compose up -d
 
 ### How do I enable HTTPS?
 
-See [Deployment Guide - HTTPS Setup](https://github.com/loglux/authmcp-gateway/blob/main/docs/DEPLOYMENT.md#https-setup)
+ 
 
 Options:
 1. Nginx + Let's Encrypt (recommended)
@@ -151,7 +151,7 @@ docker exec authmcp-gateway curl http://backend:8001/health
 **Database logs:**
 - Security events: `data/auth.db` → `security_events` table
 
-See [Logging Architecture](https://github.com/loglux/authmcp-gateway/blob/main/docs/LOGGING.md)
+ 
 
 ### How long are logs kept?
 
@@ -205,7 +205,7 @@ git pull
 docker-compose up -d --build
 ```
 
-Old logs in database can be migrated. See [Logging Guide](https://github.com/loglux/authmcp-gateway/blob/main/docs/LOGGING.md#migration-from-database)
+Old logs in database can be migrated.
 
 ---
 
@@ -259,7 +259,7 @@ docker exec -it authmcp-gateway authmcp-gateway create-user --superuser
 - Keep strong passwords
 - Update regularly
 
-See [Security Testing Guide](https://github.com/loglux/authmcp-gateway/blob/main/docs/SECURITY_TESTING.md)
+ 
 
 ### Can I disable authentication?
 

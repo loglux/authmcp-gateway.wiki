@@ -25,7 +25,6 @@ git clone https://github.com/loglux/authmcp-gateway.wiki.git
 
 # 3. Copy templates and push
 cd authmcp-gateway.wiki
-cp ../docs/internal/wiki-templates/*.md .
 git add .
 git commit -m "📚 Add Wiki documentation"
 git push
@@ -58,5 +57,3 @@ Use `[[Page Name]]` syntax for wiki links:
 - `[[Troubleshooting]]` → Links to Troubleshooting page
 
 External links use markdown:
-- `[Deployment Guide](https://github.com/loglux/authmcp-gateway/blob/main/docs/DEPLOYMENT.md)`
-

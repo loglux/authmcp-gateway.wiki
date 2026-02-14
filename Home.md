@@ -12,13 +12,8 @@ New to AuthMCP Gateway? Start here:
 
 ## 📚 Technical Documentation
 
-For detailed technical docs, see the main repository:
-
-- **[Deployment Guide](https://github.com/loglux/authmcp-gateway/blob/main/docs/DEPLOYMENT.md)** - Production setup with HTTPS, cloud platforms
-- **[API Reference](https://github.com/loglux/authmcp-gateway/blob/main/docs/API.md)** - Complete REST API documentation
-- **[Logging Architecture](https://github.com/loglux/authmcp-gateway/blob/main/docs/LOGGING.md)** - File-based logging system
+- **[API Reference](API)** - Complete REST API documentation
 - **[Security Testing](Security-Testing)** - MCP security audit tools and testing guide
-- **[Security Testing (Advanced)](https://github.com/loglux/authmcp-gateway/blob/main/docs/SECURITY_TESTING.md)** - Manual security verification procedures
 - **[Codex Registration](Codex-Registration)** - OAuth + DCR manual login flow
 
 ## 💬 Community & Support
@@ -34,9 +29,9 @@ For detailed technical docs, see the main repository:
 - **Setup first admin:** Visit `http://localhost:9105/setup` after installation
 - **Add MCP server:** Admin Panel → MCP Servers → Add Server
 - **View logs:** Admin Panel → Auth Logs / MCP Activity
-- **API Reference:** https://github.com/loglux/authmcp-gateway/blob/main/docs/API.md
+- **API Reference:** https://github.com/loglux/authmcp-gateway/wiki/API
 - **Security audit:** Admin Panel → Security Audit - Test MCP servers for vulnerabilities
-- **Configure HTTPS:** See [Deployment Guide](https://github.com/loglux/authmcp-gateway/blob/main/docs/DEPLOYMENT.md#https-setup)
+ 
 
 ### Integration Examples
 
@@ -105,7 +100,7 @@ Then you can call tools in Codex chat, for example:
 - `mcp__rag__rag_query`
 
 **Python Client:**
-See [API Reference - Python Examples](https://github.com/loglux/authmcp-gateway/blob/main/docs/API.md#python-example-oauth2-client)
+See [API Reference - Python Examples](API#python-example-oauth2-client)
 
 ## 🤝 Contributing
 

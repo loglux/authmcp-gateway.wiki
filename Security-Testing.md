@@ -186,8 +186,7 @@ jobs:
 ## Security Testing Documentation
 
 For detailed testing procedures and manual testing guides, see:
-- [docs/SECURITY_TESTING.md](../docs/SECURITY_TESTING.md) - Comprehensive testing guide
-- [docs/SECURITY.md](../docs/SECURITY.md) - Security policy and reporting
+- [Security Policy](https://github.com/loglux/authmcp-gateway/security/policy) - Security policy and reporting
 
 ## Related Features
 
@@ -197,7 +196,7 @@ For detailed testing procedures and manual testing guides, see:
 
 ## Screenshots
 
-![MCP Security Audit Interface](https://raw.githubusercontent.com/loglux/authmcp-gateway/main/docs/screenshots/05-mcp-security-audit.png)
+![MCP Security Audit Interface](https://raw.githubusercontent.com/loglux/authmcp-gateway/main/screenshots/05-mcp-security-audit.png)
 
 ---
 
