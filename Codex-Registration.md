@@ -65,7 +65,6 @@ You can refresh tokens with the helper script without going through the manual a
 python3 scripts/codex_refresh_mcp.py rag https://your-domain.com/oauth/token
 ```
 
-There is also a small wrapper script: `scripts/codex-refresh`.
 
 ## Calling Tools From Codex
 

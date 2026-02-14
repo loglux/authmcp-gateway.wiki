@@ -34,6 +34,7 @@ For detailed technical docs, see the main repository:
 - **Setup first admin:** Visit `http://localhost:9105/setup` after installation
 - **Add MCP server:** Admin Panel → MCP Servers → Add Server
 - **View logs:** Admin Panel → Auth Logs / MCP Activity
+- **API Reference:** https://github.com/loglux/authmcp-gateway/blob/main/docs/API.md
 - **Security audit:** Admin Panel → Security Audit - Test MCP servers for vulnerabilities
 - **Configure HTTPS:** See [Deployment Guide](https://github.com/loglux/authmcp-gateway/blob/main/docs/DEPLOYMENT.md#https-setup)
 
@@ -98,7 +99,6 @@ You can refresh tokens with the helper script without going through the manual a
 python3 scripts/codex_refresh_mcp.py rag https://your-domain.com/oauth/token
 ```
 
-There is also a small wrapper script: `scripts/codex-refresh`.
 
 Then you can call tools in Codex chat, for example:
 - `mcp__rag__list_knowledge_bases`
