@@ -49,7 +49,7 @@ New to AuthMCP Gateway? Start here:
 ```
 
 **Python Client:**
-See [API Reference - Python Examples](API#python-example-oauth2-client)
+See the API Reference.
 
 ## 🤝 Contributing
 
