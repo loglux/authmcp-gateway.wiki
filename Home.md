@@ -19,6 +19,7 @@ For detailed technical docs, see the main repository:
 - **[Logging Architecture](https://github.com/loglux/authmcp-gateway/blob/main/docs/LOGGING.md)** - File-based logging system
 - **[Security Testing](Security-Testing)** - MCP security audit tools and testing guide
 - **[Security Testing (Advanced)](https://github.com/loglux/authmcp-gateway/blob/main/docs/SECURITY_TESTING.md)** - Manual security verification procedures
+- **[Codex Registration](Codex-Registration)** - OAuth + DCR manual login flow
 
 ## 💬 Community & Support
 
@@ -53,6 +54,26 @@ For detailed technical docs, see the main repository:
   }
 }
 ```
+
+**Codex (OAuth + DCR, Manual Callback):**
+1. Add the MCP server in Codex:
+```bash
+codex mcp add rag --url https://your-domain.com/mcp/your-backend
+```
+2. Open the printed **Authorize URL** in a browser and sign in.
+3. After login, the browser redirects to:
+```
+http://127.0.0.1:<port>/callback?code=...&state=...
+```
+4. Copy that full URL and call it from another terminal:
+```bash
+curl "http://127.0.0.1:<port>/callback?code=...&state=..."
+```
+You should see: `Authentication complete. You may close this window.`
+
+Then you can call tools in Codex chat, for example:
+- `mcp__rag__list_knowledge_bases`
+- `mcp__rag__rag_query`
 
 **Python Client:**
 See [API Reference - Python Examples](https://github.com/loglux/authmcp-gateway/blob/main/docs/API.md#python-example-oauth2-client)
