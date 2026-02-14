@@ -26,7 +26,6 @@ New to AuthMCP Gateway? Start here:
 
 - **Setup first admin:** Visit `http://localhost:9105/setup` after installation
 - **Add MCP server:** Admin Panel → MCP Servers → Add Server
-- **View logs:** Admin Panel → Auth Logs / MCP Activity
 - **API Reference:** https://github.com/loglux/authmcp-gateway/wiki/API
 - **Security audit:** Admin Panel → Security Audit - Test MCP servers for vulnerabilities
  
