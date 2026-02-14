@@ -13,8 +13,6 @@ New to AuthMCP Gateway? Start here:
 ## 📚 Technical Documentation
 
 - **[API Reference](API)** - Complete REST API documentation
-- **[Security Testing](Security-Testing)** - MCP security audit tools and testing guide
-- **[Codex Registration](Codex-Registration)** - OAuth + DCR manual login flow
 
 ## 💬 Community & Support
 
@@ -50,54 +48,6 @@ New to AuthMCP Gateway? Start here:
   }
 }
 ```
-
-**Codex (OAuth + DCR, Manual Callback):**
-1. Add the MCP server in Codex:
-```bash
-codex mcp add rag --url https://your-domain.com/mcp/your-backend
-```
-2. Open the printed **Authorize URL** in a browser and sign in.
-3. After login, the browser redirects to:
-```
-http://127.0.0.1:<port>/callback?code=...&state=...
-```
-4. Copy that full URL and call it from another terminal:
-```bash
-curl "http://127.0.0.1:<port>/callback?code=...&state=..."
-```
-You should see: `Authentication complete. You may close this window.`
-
-**Headless token storage (important):**
-If Codex runs on a headless server, it may fail to read MCP OAuth tokens from the OS keyring. Set file storage:
-
-```toml
-# ~/.codex/config.toml
-mcp_oauth_credentials_store = "file"
-```
-
-Reference: https://developers.openai.com/codex/config-reference
-
-Without this parameter Codex fails to refresh tokens because it looks for a keyring security service and
-fails. That forces you to re-login each time again and again following the manual procedure above.
-After updating the config, restart Codex.
-
-If you are already locked out and see this warning:
-
-```
-⚠ The rag MCP server is not logged in. Run `codex mcp login rag`.
-⚠ MCP startup incomplete (failed: rag)
-```
-
-You can refresh tokens with the helper script without going through the manual authentication procedure again:
-
-```bash
-python3 scripts/codex_refresh_mcp.py rag https://your-domain.com/oauth/token
-```
-
-
-Then you can call tools in Codex chat, for example:
-- `mcp__rag__list_knowledge_bases`
-- `mcp__rag__rag_query`
 
 **Python Client:**
 See [API Reference - Python Examples](API#python-example-oauth2-client)
